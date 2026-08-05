@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+/* =============================================
+   Heritage Crest Publishing — Theme Stylesheet
+   ============================================= */
+
+:root {
+    /* Brand Colors */
+    --primary: #D6C68B;      /* deep heritage maroon */
+    --primary-dark: #0F2944;
+    --primary-light: rgba(15, 41, 68, 0.8);
+    --gradient-sec: linear-gradient(180deg, #744F21 -39.06%, #E0B66C 51.25%, #744F21 141.56%);    /* antique gold */
+    --black: #1c1410;        /* ink black-brown */
+    --light: #faf6ef;        /* aged paper */
+    --cream: #f2e9d8;
+    --text: #111;
+    --muted: #333;
+    --white: #ffffff;
+
+    /* Typography */
+    --font-heading: "Oswald", sans-serif;
+    --font-body: "Plus Jakarta Sans", sans-serif;
+
+    /* Effects */
+    --transition: all 0.3s ease-in-out;
+    --radius: 10px;
+    --shadow-sm: 0 2px 10px rgba(28, 20, 16, 0.06);
+    --shadow-md: 0 10px 30px rgba(28, 20, 16, 0.1);
+}
+
+/* ===== Base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text);
+    background-color: var(--light);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary);
+    transition: var(--transition);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.brand-accent {
+    color: var(--secondary);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.btn-outline-primary {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 0.75rem;
+    display: inline-block;
+}
+
+/* ===== Header / Navbar ===== */
+.site-header {
+    width: 100%;
+    z-index: 1000;
+    position: relative;
+}
+
+/* --- Top bar --- */
+.top-bar {
+    background: var(--white);
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(15, 41, 68, 0.08);
+}
+
+.top-bar-text {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.top-bar-phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    color: var(--primary-dark);
+}
+
+.top-bar-phone:hover {
+    color: var(--black);
+}
+
+.top-bar-phone-icon {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--primary-dark);
+    color: var(--white);
+    font-size: 0.75rem;
+}
+
+.btn-chat {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--gradient-sec);
+    color: var(--black);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 6px 6px 6px 20px;
+    border-radius: 50px;
+    transition: var(--transition);
+}
+
+.btn-chat:hover {
+    color: var(--black);
+    filter: brightness(1.08);
+}
+
+.btn-chat-arrow {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--primary-dark);
+    font-size: 0.7rem;
+}
+
+/* --- Main nav --- */
+.main-nav {
+    background: var(--primary-dark);
+    padding: 0;
+}
+
+.main-nav .navbar-brand img {
+    height: 48px;
+}
+
+.navbar-brand-logo {
+    background: var(--white);
+    padding: 8px 22px;
+    border-radius: 0 0 14px 14px;
+    box-shadow: var(--shadow-md);
+}
+
+.navbar-brand-logo img {
+    height: 74px;
+}
+
+.main-nav-left,
+.main-nav-right {
+    flex-wrap: wrap;
+}
+
+.main-nav .nav-link {
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--white) !important;
+    padding: 26px 16px;
+    transition: var(--transition);
+}
+
+.main-nav .nav-link.active,
+.main-nav .nav-link:hover {
+    color: var(--black) !important;
+}
+
+.main-nav .nav-link.active {
+    background: var(--gradient-sec);
+    border-radius: 50px;
+    padding: 8px 20px;
+}
+
+@media (max-width: 991px) {
+    .navbar-brand-logo {
+        display: none;
+    }
+
+    .main-nav .navbar-collapse {
+        background: var(--primary-dark);
+        margin: 0 -12px;
+        padding: 0.5rem 1.5rem 1.5rem;
+    }
+
+    .main-nav .nav-link {
+        padding: 10px 16px;
+    }
+
+    .main-nav .nav-link.active {
+        display: inline-block;
+        padding: 8px 20px;
+    }
+}

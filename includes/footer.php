@@ -51,20 +51,21 @@
 </footer>
 <!-- ===== /Footer ===== -->
 
-<!-- Back to top -->
-<button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<!-- 1. jQuery (REQUIRED FIRST FOR SLICK) -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
-<!-- Bootstrap JS Bundle -->
+<!-- 2. Bootstrap JS Bundle -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<!-- AOS Animation -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+<!-- 3. Slick Carousel JS (Loaded AFTER jQuery) -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
 
-<!-- GSAP -->
+<!-- 4. GSAP -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
-<!-- Main JS -->
+<!-- 5. Main JS (Loaded LAST) -->
 <script src="js/main.js"></script>
+
 </body>
 </html>

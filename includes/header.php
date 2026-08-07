@@ -11,30 +11,31 @@ $currentPage = basename($_SERVER['PHP_SELF']);
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title><?php echo isset($pageTitle) ? $pageTitle . ' | ' . SITE_NAME : SITE_NAME; ?></title>
-<meta name="description" content="<?php echo isset($pageDescription) ? $pageDescription : 'Heritage Crest Publishing - crafting timeless stories, one page at a time.'; ?>">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?php echo isset($pageTitle) ? $pageTitle . ' | ' . SITE_NAME : SITE_NAME; ?></title>
+    <meta name="description" content="<?php echo isset($pageDescription) ? $pageDescription : 'Heritage Crest Publishing - crafting timeless stories, one page at a time.'; ?>">
 
-<!-- Favicon -->
-<link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
 
-<!-- Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<!-- Bootstrap 5 CSS -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-<!-- Font Awesome 5 -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- Font Awesome 5 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 
-<!-- AOS Animation -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css" rel="stylesheet">
+    <!-- Slick Carousel CSS (Core + Theme) -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
 
-<!-- Theme CSS -->
-<link rel="stylesheet" href="css/style.css">
+    <!-- Theme CSS -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -95,10 +96,12 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                             </li>
                         </ul>
                     </div>
-                    <div class="col-lg-4 d-none d-lg-flex justify-content-center">
-                        <a class="navbar-brand-logo" href="index.php">
-                            <img src="assets/images/logo.png" alt="Heritage Crest Publishing">
-                        </a>
+                    <div class="col-lg-4">
+                        <div class="logo-wrapper">
+                            <a class="navbar-brand-logo" href="index.php">
+                                <img src="assets/images/logo.png" alt="Heritage Crest Publishing">
+                            </a>
+                        </div>
                     </div>
                     <div class="col-lg-4">
                         <ul class="navbar-nav main-nav-right justify-content-lg-end">

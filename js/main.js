@@ -15,19 +15,28 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // GSAP + ScrollTrigger
-    if (typeof gsap !== 'undefined') {
+    if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
         gsap.registerPlugin(ScrollTrigger);
     }
 
-    // Sticky header shadow on scroll
+    // Sticky header shadow & Back-to-top on scroll (Throttled via requestAnimationFrame)
     const header = document.getElementById('siteHeader');
     const backToTop = document.getElementById('backToTop');
+    let ticking = false;
 
-    window.addEventListener('scroll', function () {
-        const scrolled = window.scrollY > 50;
-        if (header) header.classList.toggle('scrolled', scrolled);
-        if (backToTop) backToTop.classList.toggle('show', window.scrollY > 400);
-    });
+    if (header || backToTop) {
+        window.addEventListener('scroll', function () {
+            if (!ticking) {
+                window.requestAnimationFrame(function () {
+                    const scrollY = window.scrollY;
+                    if (header) header.classList.toggle('scrolled', scrollY > 50);
+                    if (backToTop) backToTop.classList.toggle('show', scrollY > 400);
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+    }
 
     // Back to top
     if (backToTop) {
@@ -40,10 +49,48 @@ document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('#mainNav .nav-link').forEach(function (link) {
         link.addEventListener('click', function () {
             const nav = document.getElementById('mainNav');
-            if (nav && nav.classList.contains('show')) {
-                new bootstrap.Collapse(nav).hide();
+            if (nav && nav.classList.contains('show') && typeof bootstrap !== 'undefined') {
+                const collapseInstance = bootstrap.Collapse.getInstance(nav) || new bootstrap.Collapse(nav);
+                collapseInstance.hide();
             }
         });
     });
+
+    // Sponsor Slick Slider Init
+    if (typeof jQuery !== 'undefined' && jQuery.fn.slick) {
+        jQuery('.sponsor-slider').slick({
+            slidesToShow: 7,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed:0,
+            speed: 8000,         
+            cssEase: 'linear',
+            infinite: true,
+            dots: false,
+            arrows: false,
+            pauseOnHover: false,
+            pauseOnFocus: false,
+            responsive: [
+                {
+                    breakpoint: 1200,
+                    settings: {
+                        slidesToShow: 6
+                    }
+                },
+                {
+                    breakpoint: 768,
+                    settings: {
+                        slidesToShow: 4
+                    }
+                },
+                {
+                    breakpoint: 480,
+                    settings: {
+                        slidesToShow: 2
+                    }
+                }
+            ]
+        });
+    }
 
 });

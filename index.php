@@ -12,6 +12,7 @@ include 'includes/header.php';
     <div class="banner-main">
         <div class="container">
             <div class="row">
+
                 <div class="col-xxl-5">
                     <div class="banner-content">
                         <h4 class="banner-sub-title" data-aos="fade-right">Start Your Publishing Journey With Heritage Crest Publishing</h4>
@@ -105,28 +106,32 @@ include 'includes/header.php';
                             <div class="accordion-item">
                                 <h2 class="accordion-header">
                                 <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                 oUR viSSION
+                                 OUR ViSSION
                                 </button>
                                 </h2>
                                 <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
                                 <div class="accordion-body">
-                                    <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                                   <p>To create a publishing experience catered to individual goals where every author feels heard, supported, and empowered to share stories that inform, inspire, and leave a lasting impact.</p>
                                 </div>
                                 </div>
                             </div>
                             <div class="accordion-item">
                                 <h2 class="accordion-header">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                    Accordion Item #2
+                                   OUR MISSION
                                 </button>
                                 </h2>
                                 <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                                 <div class="accordion-body">
-                                    <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                                   <p>To empower authors to share their stories in the most authentic and impactful way possible, fostering a collaborative relationship that values creativity, quality, and individuality.</p>
                                 </div>
                                 </div>
                             </div>
                         </div>
+                    </div>
+                    <div class="main-btns">
+                        <a href="about.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                        <a href="about.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
                     </div>
                 </div>
             </div>
@@ -135,4 +140,180 @@ include 'includes/header.php';
 </section>
 
 
-<?php include 'includes/footer.php'; ?>
+
+<section class="services-sec blue-sec">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h3 class="main-sub-title">
+                    what we offer
+                </h3>
+                <h2 class="main-title">
+                    Professional Book Writing and Publishing Services You Can Trust
+                </h2>
+            </div>
+            <div class="col-12">
+                <div class="services-slider">
+                    <?php include 'includes/services-slider.php'; ?>
+                </div>
+            </div>
+            <div class="col-lg-12">
+                <div class="main-btns">
+                    <a href="about.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                    <a href="about.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="publishing-partner">
+    <div class ="container">
+        <div class="row">
+            <div class="col-lg-7">
+                <div class="publishing-partner-content">
+                    <h3 class="main-sub-title">
+                        YOUR PUBLISHING PARTNER
+                    </h3>
+                    <h2 class="main-title">
+                       Publishing Is Better When You Have the Right Partner
+                    </h2>
+
+                    <div class="publishing-content-main">
+                        <div class="publishing-content-images">
+                            <img src="assets/images/Rectangle 40193_compressed.webp" alt="">
+                        </div>
+                        <div class="content">
+                            <p>The process of publishing does not have to be daunting. We make everything easy through good communication and experts who will guide you right through the process from manuscript to finished ebook.</p>
+                            <ul class="points">
+                                <li> <img src="assets/images/Group 1707491350.png" alt="Check"> Expert guidance throughout the publishing process</li>
+                                <li> <img src="assets/images/Group 1707491350.png" alt="Check"> Personalized approach to meet your unique needs</li>
+                                <li> <img src="assets/images/Group 1707491350.png" alt="Check"> Comprehensive range of publishing services</li>
+                            </ul>
+                            <div class="main-btns">
+                                <a href="services.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                                <a href="services.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="publishing-right-main" data-aos="fade-left" data-aos-delay="300">
+                    <div class="publishing-logo-stamp">
+                        <img src="assets/images/Group 1707491258_compressed.webp" alt="Heritage Crest Publishing">
+                    </div>
+                    <div class="publishing-airoplane">
+                        <img src="assets/images/Group 1707491301_compressed.webp" alt="Heritage Crest Publishing">
+                    </div>
+                    <div class="publishing-girl-group">
+                        <div class="publishing-girl-bg">
+                            <img src="assets/images/Group 2085664483.png" alt="Heritage Crest Publishing">
+                        </div>
+                        <div class="publishing-girl">
+                            <img src="assets/images/image 1597_compressed.webp" alt="Heritage Crest Publishing">
+                        </div>
+                    </div>
+                        
+                </div>
+            </div>
+        </div>
+</section>
+
+<section class="special-welcome">
+    <div class="left-image">
+        <img src="assets/images/Rectangle 40191_compressed.webp" alt="Heritage Crest Publishing">
+    </div>
+    <div class="right-image">
+        <img src="assets/images/Rectangle 40190 (1)_compressed.webp" alt="Heritage Crest Publishing">
+    </div>
+    <div class="welcome-content-main">
+        <h3 class="main-sub-title">
+            A Special Welcome to Heritage Crest Publishing
+        </h3>
+        <h2 class="main-title">
+            FOR FIRST-TIME AUTHORS
+        </h2>
+        <h2 class="discount-title">
+            Receive 50% Off
+        </h2>
+        <h2 class="main-title">
+            Your First Book Publishing Package
+        </h2>
+        <div class="main-btns">
+            <a href="services.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+            <a href="services.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
+        </div>
+    </div>
+</section>
+
+
+<!--{{{{{{{{{{{{{    04 FEATURED    }}}}}}}}}}}}} -->
+<section class="featured-sec">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h3 class="main-sub-title">
+                   EXPLORE OUR FEATURED PUBISHED COLLECTION
+                </h3>
+                <h2 class="main-title">
+                    Books Crafted Across Genres Stories Created for Every Reader
+                </h2>
+            </div>
+            <div class="col-12">
+                <?php include 'includes/featured-tabs.php'; ?>
+            </div>
+            <div class="col-lg-12">
+                <div class="main-btns">
+                    <a href="services.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                    <a href="services.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- {{{{{{{{{{{ 09 CTA }}}}}}}}}}} -->
+  <section class="cta-sec blue-sec">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-5">
+                <div class="cta-content">
+                    <h3 class="main-sub-title">
+                        HERITAGE CREST PUBLISHING
+                    </h3>
+                    <h2>START YOUR PUBLISHING JOURNEY WITH 50% OFF</h2>
+                    <p>Don't let the process of publishing your book become a compromise on its quality. Make the most out of our special offer of 50% off and get all the help that you need in editing and publishing your work.</p>
+                    <div class="main-btns">
+                        <a href="services.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                        <a href="services.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="cta-image-main">
+                    <div class="cta-book-bg">
+                        <img src="assets/images/Group 1707491164_compressed.webp">
+                    </div>
+                    <div class="cta-books">
+                        <img src="assets/images/">
+                    </div>
+                    <div class="cta-righthand-book">
+                        <img src="assets/images/image 1622_compressed">
+                    </div>
+                    <div class="shadow">
+                        <img src="assets/images/Ellipse28948.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  
+  <?php include 'includes/contact.php'; ?>
+  
+  <?php include 'includes/footer.php'; ?>
+  
+ 

@@ -2,7 +2,15 @@
 // Heritage Crest Publishing — Main JS
 // =============================================
 
-document.addEventListener('DOMContentLoaded', function () {
+function domReady(callback) {
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', callback);
+    } else {
+        callback();
+    }
+}
+
+domReady(function () {
 
     // AOS Init
     if (typeof AOS !== 'undefined') {
@@ -56,14 +64,16 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
+  
+
     // Sponsor Slick Slider Init
     if (typeof jQuery !== 'undefined' && jQuery.fn.slick) {
         jQuery('.sponsor-slider').slick({
-            slidesToShow: 7,
+            slidesToShow: 6,
             slidesToScroll: 1,
             autoplay: true,
-            autoplaySpeed:0,
-            speed: 8000,         
+            autoplaySpeed: 2000,
+            speed: 8000,
             cssEase: 'linear',
             infinite: true,
             dots: false,
@@ -92,5 +102,19 @@ document.addEventListener('DOMContentLoaded', function () {
             ]
         });
     }
+      // Pure JS Tab Switcher
+document.querySelectorAll('.tab-btn').forEach(button => {
+  button.addEventListener('click', () => {
+    const targetId = button.getAttribute('data-target');
+
+    // Toggle active state for tab buttons
+    document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+    button.classList.add('active');
+
+    // Toggle active state for content panes
+    document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
+    document.getElementById(targetId).classList.add('active');
+  });
+});
 
 });

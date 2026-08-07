@@ -62,15 +62,7 @@ img {
     border-color: var(--primary-dark);
 }
 
-.btn-outline-primary {
-    color: var(--primary);
-    border-color: var(--primary);
-}
 
-.btn-outline-primary:hover {
-    background-color: var(--primary);
-    border-color: var(--primary);
-}
 
 .section-padding {
     padding: 100px 0;
@@ -559,4 +551,462 @@ ul.banner-points li span {
 .brand-logo img {
     height: 50px;
     object-fit: contain;
+}
+
+/* Custom Styling using CSS Variables */
+.featured-tabs {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: var(--font-heading);
+}
+
+/* Tab Header Buttons */
+.tab-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 50px;
+}
+
+.tab-btn {
+  background-color: var(--white);
+  color: var(--text);
+  border: 1.5px solid #111;
+  border-radius: 50px;
+  padding: 8px 24px;
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.tab-btn.active, 
+.tab-btn:hover {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--black);
+}
+
+/* Tab Content Visibility */
+.tab-pane {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.tab-pane.active {
+  display: block;
+  opacity: 1;
+}
+
+/* Grid Layout for Asymmetrical Book Display */
+.book-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.book-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  flex: 1;
+}
+
+.book-col.center-align {
+  justify-content: center;
+}
+
+/* Book Image Styling & Card Scale */
+.book-card {
+  width: 100%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+}
+
+.book-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.book-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .book-grid {
+    flex-direction: column;
+  }
+  
+  .tab-buttons {
+    gap: 8px;
+  }
+}
+/* Contact Section Custom Styling */
+.contact-sec {
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+/* Left Image Framing */
+.contact-img-box {
+    padding: 12px;
+    border: 3px solid var(--primary);
+    border-radius: 20px;
+    display: inline-block;
+    width: 100%;
+}
+
+.contact-img-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Form Headings */
+.contact-content .main-sub-title {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.contact-content .main-title {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--primary-dark);
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+/* Input Fields */
+.contact-form .form-label {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.contact-form .form-control {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    padding: 10px 18px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    outline: none;
+    transition: var(--transition);
+}
+
+.contact-form textarea.form-control {
+    border-radius: 20px;
+    resize: none;
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--primary-dark);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Submit Button Gradient */
+.btn-submit {
+    width: 100%;
+    background: var(--gradient-sec);
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 20px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+.btn-submit:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Footer Container & Background Overlay */
+.main-footer {
+  background-image: url('../assets/images/footer-bg.png');
+  color: var(--white);
+  font-family: var(--font-body);
+  position: relative;
+}
+
+/* --- 1. Newsletter Styling --- */
+.newsletter-wrapper {
+  padding: 60px 0 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.newsletter-content .sub-title {
+  color: var(--primary);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+.newsletter-content .main-title {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  margin: 10px 0 5px;
+  color: var(--white);
+  letter-spacing: 0.5px;
+}
+
+.newsletter-content .secondary-title {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  color: var(--primary);
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.newsletter-content .description {
+  font-size: 13px;
+  color: #d1d5db;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Newsletter Form Inputs */
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.newsletter-form .form-group {
+  flex: 1;
+}
+
+.newsletter-form .form-control {
+  width: 100%;
+  height: 48px;
+  border-radius: 50px;
+  border: none;
+  padding: 0 25px;
+  font-size: 14px;
+  font-family: var(--font-body);
+  color: var(--text);
+}
+
+.newsletter-form .form-control::placeholder {
+  color: #777;
+}
+
+/* --- 2. Shared Buttons Styling --- */
+.btn-gradient {
+  background: var(--gradient-sec);
+  color: var(--black);
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 0 25px;
+  height: 48px;
+  border-radius: 50px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: var(--transition);
+}
+
+.btn-gradient i {
+  background: var(--white);
+  color: var(--black);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+}
+
+.btn-gradient.btn-sm {
+  height: 38px;
+  padding: 0 20px;
+  font-size: 12px;
+}
+
+.btn-gradient:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  color: var(--black);
+}
+
+/* --- 3. Footer Main Links Columns --- */
+.footer-links-wrapper {
+  padding: 50px 0 20px;
+}
+
+.footer-col .col-title {
+  font-family: var(--font-heading);
+  color: var(--primary);
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.footer-col .col-text {
+  font-size: 12px;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 12px;
+}
+
+.footer-links li::before {
+  content: "•";
+  color: var(--white);
+  position: absolute;
+  left: 0;
+  font-size: 12px;
+}
+
+.footer-links li a {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 12px;
+  transition: var(--transition);
+}
+
+.footer-links li a:hover {
+  color: var(--primary);
+}
+
+/* --- 4. Info & Social Bar --- */
+.footer-info-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 30px 0;
+  margin-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 13px;
+  color: #ddd;
+}
+
+.footer-info-bar .info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-info-bar .info-item i {
+  color: var(--primary);
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-links a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 14px;
+  transition: var(--transition);
+}
+
+.social-links a:hover {
+  color: var(--primary);
+}
+
+/* --- 5. Bottom Copyright --- */
+.footer-bottom {
+  background-color: #071320;
+  padding: 15px 0;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+.legal-links a {
+  color: #aaa;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.legal-links a:hover {
+  color: var(--white);
+}
+
+.legal-links .sep {
+  margin: 0 8px;
+  color: #555;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .newsletter-form {
+    flex-direction: column;
+  }
+  
+  .newsletter-form .form-group,
+  .btn-gradient {
+    width: 100%;
+  }
+
+  .footer-info-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
 }

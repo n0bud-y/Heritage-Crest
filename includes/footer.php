@@ -1,71 +1,134 @@
-<!-- ===== Footer ===== -->
-<footer class="site-footer">
-    <div class="container">
-        <div class="row gy-4">
-            <div class="col-lg-4 col-md-6">
-                <a class="footer-brand" href="index.php">Heritage <span class="brand-accent">Crest</span></a>
-                <p class="footer-text">Crafting timeless stories, one page at a time. We help authors bring their manuscripts to life through expert editing, design, and publishing.</p>
-                <div class="social-links">
-                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                </div>
-            </div>
-            <div class="col-lg-2 col-md-6">
-                <h5 class="footer-heading">Explore</h5>
-                <ul class="footer-links">
-                    <li><a href="index.php">Home</a></li>
-                    <li><a href="about.php">About</a></li>
-                    <li><a href="books.php">Books</a></li>
-                    <li><a href="authors.php">Authors</a></li>
-                </ul>
-            </div>
-            <div class="col-lg-2 col-md-6">
-                <h5 class="footer-heading">Services</h5>
-                <ul class="footer-links">
-                    <li><a href="services.php">Editing</a></li>
-                    <li><a href="services.php">Cover Design</a></li>
-                    <li><a href="services.php">Publishing</a></li>
-                    <li><a href="services.php">Marketing</a></li>
-                </ul>
-            </div>
-            <div class="col-lg-4 col-md-6">
-                <h5 class="footer-heading">Newsletter</h5>
-                <p class="footer-text">Subscribe for new releases and publishing tips.</p>
-                <form class="newsletter-form" action="#" method="post">
-                    <input type="email" name="newsletter_email" class="form-control" placeholder="Your email address" required>
-                    <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i></button>
+<footer class="main-footer">
+    <!-- Newsletter Section -->
+    <div class="newsletter-wrapper">
+        <div class="container">
+            <div class="newsletter-content text-center">
+                <span class="sub-title">NEWSLETTER</span>
+                <h2 class="main-title">STAY CONNECTED WITH THE WORLD OF PUBLISHING</h2>
+                <h3 class="secondary-title">INSIGHTS, TIPS & RESOURCES FOR EVERY AUTHOR</h3>
+                <p class="description">
+                    Stay up-to-date on the latest news, tips, and resources from the world of publishing. Whether you are at the beginning<br>
+                    of your writing career or ready for your next release, we've got you covered!
+                </p>
+
+                <form class="newsletter-form" action="#" method="POST">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Enter Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Enter Email Address" required>
+                    </div>
+                    <button type="submit" class="btn-gradient">
+                        SUBSCRIBE NOW <i class="fas fa-arrow-right"></i>
+                    </button>
                 </form>
             </div>
         </div>
-        <hr class="footer-divider">
-        <div class="footer-bottom">
-            <p>&copy; <?php echo date('Y'); ?> Heritage Crest Publishing. All rights reserved.</p>
-            <ul class="footer-legal">
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Terms of Service</a></li>
-            </ul>
+    </div>
+
+    <!-- Main Links Section -->
+    <div class="footer-links-wrapper">
+        <div class="container">
+            <div class="row">
+                <!-- Column 1: About Partner -->
+                <div class="col-lg-5 col-md-6 mb-4 mb-lg-0">
+                    <div class="footer-col">
+                        <h4 class="col-title">YOUR TRUSTED EBOOK PUBLISHING PARTNER</h4>
+                        <p class="col-text">
+                            With everything from manuscript development and editing to ebook publication and distribution, Heritage Crest Publishing offers assistance to authors in getting their stories out into the world with assurance. Through creativity, editorial skill, and personal attention, we ensure your publishing process is seamless.
+                        </p>
+                        <a href="#" class="btn-gradient btn-sm">
+                            GET STARTED <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="row">
+                        <!-- Column 2: Digital & Online Services -->
+                        <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 p-0">
+                            <div class="footer-col">
+                                <h4 class="col-title">DIGITAL & ONLINE SERVICES</h4>
+                                <ul class="footer-links">
+                                    <li><a href="#">Amazon Kindle (KDP) Publishing</a></li>
+                                    <li><a href="#">Apple Books & Kobo Publishing</a></li>
+                                    <li><a href="#">Ebook Distribution Services</a></li>
+                                    <li><a href="#">Book Marketing for Authors</a></li>
+                                    <li><a href="#">Author Website Development</a></li>
+                                    <li><a href="#">Social Media Marketing for Authors</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Column 3: Design & Publishing -->
+                        <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 p-0">
+                            <div class="footer-col">
+                                <h4 class="col-title">DESIGN & PUBLISHING</h4>
+                                <ul class="footer-links">
+                                    <li><a href="#">Professional Book Cover Design</a></li>
+                                    <li><a href="#">Custom Book Illustrations</a></li>
+                                    <li><a href="#">Ebook Formatting & Typesetting</a></li>
+                                    <li><a href="#">ISBN & Copyright Guidance</a></li>
+                                    <li><a href="#">Paperback & Hardcover Publishing</a></li>
+                                    <li><a href="#">Global Book Distribution</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Column 4: Writing & Editing -->
+                        <div class="col-lg-4 col-md-6 p-0">
+                            <div class="footer-col">
+                                <h4 class="col-title">WRITING & EDITING</h4>
+                                <ul class="footer-links">
+                                    <li><a href="#">Ghostwriting Services</a></li>
+                                    <li><a href="#">Manuscript Editing</a></li>
+                                    <li><a href="#">Developmental Editing</a></li>
+                                    <li><a href="#">Copy Editing & Proofreading</a></li>
+                                    <li><a href="#">Book Formatting</a></li>
+                                    <li><a href="#">Children's Book Editing</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Info & Social Bar -->
+            <div class="footer-info-bar">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span><strong>Email:</strong> infodemolink@gmail.com</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span><strong>Location:</strong> Demo Address - 12345 Area XYZ</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span><strong>Call Us:</strong> (123) 456-7890</span>
+                </div>
+                <div class="social-links">
+                    <span><strong>Follow Us On:</strong></span>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Copyright Line -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <p class="copyright-text">Copyright &copy; 2026 Heritage Crest Publishing - All Right Reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Term & Condition</a>
+                    <span class="sep">|</span>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
         </div>
     </div>
 </footer>
-<!-- ===== /Footer ===== -->
-
-<!-- 1. jQuery (REQUIRED FIRST FOR SLICK) -->
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-
-<!-- 2. Bootstrap JS Bundle -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<!-- 3. Slick Carousel JS (Loaded AFTER jQuery) -->
-<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
-
-<!-- 4. GSAP -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-
-<!-- 5. Main JS (Loaded LAST) -->
-<script src="js/main.js"></script>
-
-</body>
-</html>

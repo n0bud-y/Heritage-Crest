@@ -25,7 +25,7 @@
   <div class="tab-content">
     <!-- Active Tab Pane -->
     <div class="tab-pane active" id="tab-biographies" role="tabpanel">
-      <div class="book-grid">
+      <div class="book-grid" data-aos="fade-up">
         <!-- Column 1 (Left Double Books) -->
         <div class="book-col">
           <div class="book-card"><img src="assets/images/book1.png" alt="Signal of Fires"></div>
@@ -38,7 +38,7 @@
         </div>
 
         <!-- Column 3 (Center Featured Large Book) -->
-        <div class="book-col center-align">
+        <div class="book-col large center-align">
           <div class="book-card large"><img src="assets/images/book4.png" alt="Tides of Memory"></div>
         </div>
 
@@ -57,7 +57,154 @@
 
     <!-- Additional Tab Content Placeholder -->
     <div class="tab-pane" id="tab-romance" role="tabpanel">
-      <!-- Romance content structure goes here -->
+      <div class="book-grid" data-aos="fade-up">
+        <!-- Column 1 (Left Double Books) -->
+        <div class="book-col">
+          <div class="book-card"><img src="assets/images/book3.png" alt="Signal of Fires"></div>
+          <div class="book-card"><img src="assets/images/book4.png" alt="Bloom After Midnight"></div>
+        </div>
+
+        <!-- Column 2 (Left Medium Book) -->
+        <div class="book-col center-align">
+          <div class="book-card medium"><img src="assets/images/book1.png" alt="Painted Horizons"></div>
+        </div>
+
+        <!-- Column 3 (Center Featured Large Book) -->
+        <div class="book-col large center-align">
+          <div class="book-card large"><img src="assets/images/book3.png" alt="Tides of Memory"></div>
+        </div>
+
+        <!-- Column 4 (Right Medium Book) -->
+        <div class="book-col center-align">
+          <div class="book-card medium"><img src="assets/images/book5.png" alt="The Last Omen"></div>
+        </div>
+
+        <!-- Column 5 (Right Double Books) -->
+        <div class="book-col">
+          <div class="book-card"><img src="assets/images/book7.png" alt="Crown of Starlight"></div>
+          <div class="book-card"><img src="assets/images/book6.png" alt="Orbit of Dawn"></div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-pane" id="tab-thriller" role="tabpanel">
+      <div class="book-grid" data-aos="fade-up">
+        <!-- Column 1 (Left Double Books) -->
+        <div class="book-col">
+          <div class="book-card"><img src="assets/images/book7.png" alt="Signal of Fires"></div>
+          <div class="book-card"><img src="assets/images/book6.png" alt="Bloom After Midnight"></div>
+        </div>
+
+        <!-- Column 2 (Left Medium Book) -->
+        <div class="book-col center-align">
+          <div class="book-card medium"><img src="assets/images/book5.png" alt="Painted Horizons"></div>
+        </div>
+
+        <!-- Column 3 (Center Featured Large Book) -->
+        <div class="book-col large center-align">
+          <div class="book-card large"><img src="assets/images/book4.png" alt="Tides of Memory"></div>
+        </div>
+
+        <!-- Column 4 (Right Medium Book) -->
+        <div class="book-col center-align">
+          <div class="book-card medium"><img src="assets/images/book3.png" alt="The Last Omen"></div>
+        </div>
+
+        <!-- Column 5 (Right Double Books) -->
+        <div class="book-col">
+          <div class="book-card"><img src="assets/images/book2.png" alt="Crown of Starlight"></div>
+          <div class="book-card"><img src="assets/images/book1.png" alt="Orbit of Dawn"></div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-pane" id="tab-scifi" role="tabpanel">
+      <div class="book-grid" data-aos="fade-up">
+        <!-- Column 1 (Left Double Books) -->
+        <div class="book-col">
+          <div class="book-card"><img src="assets/images/book4.png" alt="Signal of Fires"></div>
+          <div class="book-card"><img src="assets/images/book2.png" alt="Bloom After Midnight"></div>
+        </div>
+
+        <!-- Column 2 (Left Medium Book) -->
+        <div class="book-col center-align">
+          <div class="book-card medium"><img src="assets/images/book7.png" alt="Painted Horizons"></div>
+        </div>
+
+        <!-- Column 3 (Center Featured Large Book) -->
+        <div class="book-col large center-align">
+          <div class="book-card large"><img src="assets/images/book1.png" alt="Tides of Memory"></div>
+        </div>
+
+        <!-- Column 4 (Right Medium Book) -->
+        <div class="book-col center-align">
+          <div class="book-card medium"><img src="assets/images/book5.png" alt="The Last Omen"></div>
+        </div>
+
+        <!-- Column 5 (Right Double Books) -->
+        <div class="book-col">
+          <div class="book-card"><img src="assets/images/book6.png" alt="Crown of Starlight"></div>
+          <div class="book-card"><img src="assets/images/book3.png" alt="Orbit of Dawn"></div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-pane" id="tab-selfhelp" role="tabpanel">
+      <div class="book-grid" data-aos="fade-up">
+        <!-- Column 1 (Left Double Books) -->
+        <div class="book-col">
+          <div class="book-card"><img src="assets/images/book1.png" alt="Signal of Fires"></div>
+          <div class="book-card"><img src="assets/images/book2.png" alt="Bloom After Midnight"></div>
+        </div>
+
+        <!-- Column 2 (Left Medium Book) -->
+        <div class="book-col center-align">
+          <div class="book-card medium"><img src="assets/images/book3.png" alt="Painted Horizons"></div>
+        </div>
+
+        <!-- Column 3 (Center Featured Large Book) -->
+        <div class="book-col large center-align">
+          <div class="book-card large"><img src="assets/images/book4.png" alt="Tides of Memory"></div>
+        </div>
+
+        <!-- Column 4 (Right Medium Book) -->
+        <div class="book-col center-align">
+          <div class="book-card medium"><img src="assets/images/book5.png" alt="The Last Omen"></div>
+        </div>
+
+        <!-- Column 5 (Right Double Books) -->
+        <div class="book-col">
+          <div class="book-card"><img src="assets/images/book6.png" alt="Crown of Starlight"></div>
+          <div class="book-card"><img src="assets/images/book7.png" alt="Orbit of Dawn"></div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-pane" id="tab-other" role="tabpanel">
+      <div class="book-grid" data-aos="fade-up">
+        <!-- Column 1 (Left Double Books) -->
+        <div class="book-col">
+          <div class="book-card"><img src="assets/images/book1.png" alt="Signal of Fires"></div>
+          <div class="book-card"><img src="assets/images/book3.png" alt="Bloom After Midnight"></div>
+        </div>
+
+        <!-- Column 2 (Left Medium Book) -->
+        <div class="book-col center-align">
+          <div class="book-card medium"><img src="assets/images/book6.png" alt="Painted Horizons"></div>
+        </div>
+
+        <!-- Column 3 (Center Featured Large Book) -->
+        <div class="book-col large center-align">
+          <div class="book-card large"><img src="assets/images/book4.png" alt="Tides of Memory"></div>
+        </div>
+
+        <!-- Column 4 (Right Medium Book) -->
+        <div class="book-col center-align">
+          <div class="book-card medium"><img src="assets/images/book2.png" alt="The Last Omen"></div>
+        </div>
+
+        <!-- Column 5 (Right Double Books) -->
+        <div class="book-col">
+          <div class="book-card"><img src="assets/images/book7.png" alt="Crown of Starlight"></div>
+          <div class="book-card"><img src="assets/images/book3.png" alt="Orbit of Dawn"></div>
+        </div>
+      </div>
     </div>
   </div>
 </div>

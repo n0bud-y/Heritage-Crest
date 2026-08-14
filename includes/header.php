@@ -27,6 +27,9 @@ $currentPage = basename($_SERVER['PHP_SELF']);
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
     <!-- Font Awesome 5 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 
@@ -38,6 +41,22 @@ $currentPage = basename($_SERVER['PHP_SELF']);
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <div id="pagePreloader" class="page-preloader" aria-hidden="true">
+        <div class="preloader-ring">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="preloader-text">
+            <span>Heritage</span>
+            <span>Crest</span>
+        </div>
+    </div>
+    <div class="wrapper">
+
+   
+    <div class="cursor1"></div>
+    <div class="cursor2"></div>
 
 <!-- ===== Header ===== -->
 <header class="site-header" id="siteHeader">
@@ -92,7 +111,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                                 <a class="nav-link <?php echo $currentPage === 'services.php' ? 'active' : ''; ?>" href="services.php">Services</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link <?php echo $currentPage === 'books.php' ? 'active' : ''; ?>" href="books.php">Portfolio</a>
+                                <a class="nav-link <?php echo $currentPage === 'books.php' ? 'active' : ''; ?>" href="javascript:;">Portfolio</a>
                             </li>
                         </ul>
                     </div>
@@ -109,7 +128,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                                 <a class="nav-link <?php echo $currentPage === 'testimonials.php' ? 'active' : ''; ?>" href="testimonials.php">Testimonials</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link <?php echo $currentPage === 'blogs.php' ? 'active' : ''; ?>" href="blogs.php">Our Blogs</a>
+                                <a class="nav-link <?php echo ($currentPage === 'blogs.php' || $currentPage === 'blog-single.php') ? 'active' : ''; ?>" href="blogs.php">Our Blogs</a>
                             </li>
                             <li class="nav-item">
                                 <a class="nav-link <?php echo $currentPage === 'contact.php' ? 'active' : ''; ?>" href="contact.php">Contact Us</a>

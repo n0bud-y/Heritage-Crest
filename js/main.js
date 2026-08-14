@@ -12,19 +12,146 @@ function domReady(callback) {
 
 domReady(function () {
 
+    const preloader = document.getElementById('pagePreloader');
+    if (preloader) {
+        window.addEventListener('load', function () {
+            preloader.classList.add('is-hidden');
+            setTimeout(function () {
+                preloader.remove();
+            }, 750);
+        });
+
+        setTimeout(function () {
+            if (!preloader.classList.contains('is-hidden')) {
+                preloader.classList.add('is-hidden');
+                setTimeout(function () {
+                    preloader.remove();
+                }, 750);
+            }
+        }, 2200);
+    }
+
     // AOS Init
     if (typeof AOS !== 'undefined') {
         AOS.init({
-            duration: 800,
+            duration: 400,
             easing: 'ease-out-cubic',
             once: true,
-            offset: 80
+            offset: 40,
+            delay: 0,
+            throttleDelay: 0,
+            mirror: true,
+            anchorPlacement: 'top-bottom'
         });
     }
 
     // GSAP + ScrollTrigger
     if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
         gsap.registerPlugin(ScrollTrigger);
+    }
+
+    function initSplitWordAnimations() {
+        if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') {
+            return;
+        }
+
+        document.querySelectorAll('.gsap-split-words').forEach(function (element) {
+            if (element.dataset.splitInitialized === 'true') {
+                return;
+            }
+
+            element.dataset.splitInitialized = 'true';
+
+            const originalText = element.textContent.trim();
+            if (!originalText) {
+                return;
+            }
+
+            const words = originalText.split(/(\s+)/).filter(function (part) {
+                return part.length > 0;
+            });
+
+            const wrappedHTML = words.map(function (part) {
+                if (/^\s+$/.test(part)) {
+                    return part;
+                }
+                return '<span class="split-word">' + part + '</span>';
+            }).join('');
+
+            element.innerHTML = wrappedHTML;
+
+            const wordElements = element.querySelectorAll('.split-word');
+            gsap.set(wordElements, {
+                opacity: 0,
+                y: 34,
+                willChange: 'transform, opacity'
+            });
+
+            ScrollTrigger.create({
+                trigger: element,
+                start: 'top 85%',
+                once: false,
+                onEnter: function () {
+                    gsap.to(wordElements, {
+                        opacity: 1,
+                        y: 0,
+                        duration: 0.8,
+                        ease: 'power3.out',
+                        stagger: 0.06
+                    });
+                },
+                onLeaveBack: function () {
+                    gsap.set(wordElements, {
+                        opacity: 0,
+                        y: 34
+                    });
+                }
+            });
+        });
+    }
+
+    initSplitWordAnimations();
+
+    // Cursor pointer
+    const cursor1 = document.querySelector('.cursor1');
+    const cursor2 = document.querySelector('.cursor2');
+
+    if (cursor1 && cursor2) {
+        let mouseX = window.innerWidth / 2;
+        let mouseY = window.innerHeight / 2;
+
+        function updateCursorPosition() {
+            cursor1.style.transform = 'translate(' + mouseX + 'px, ' + mouseY + 'px) translate(-50%, -50%)';
+            cursor2.style.transform = 'translate(' + mouseX + 'px, ' + mouseY + 'px) translate(-50%, -50%)';
+        }
+
+        function handleMouseMove(e) {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            cursor1.classList.add('is-visible');
+            cursor2.classList.add('is-visible');
+        }
+
+        window.addEventListener('mousemove', handleMouseMove);
+        window.addEventListener('mousemove', updateCursorPosition);
+
+        document.querySelectorAll('a, button, input, textarea, .btn, .nav-link, .slick-arrow, .accordion-button, h1, h2, h3, h4, h5, h6, p, span').forEach(function (element) {
+            element.addEventListener('mouseenter', function () {
+                cursor1.classList.add('is-hovered');
+                cursor2.classList.add('is-hovered');
+            });
+            element.addEventListener('mouseleave', function () {
+                cursor1.classList.remove('is-hovered');
+                cursor2.classList.remove('is-hovered');
+            });
+        });
+
+        document.addEventListener('mouseleave', function () {
+            cursor1.classList.remove('is-visible');
+            cursor2.classList.remove('is-visible');
+        });
+
+        updateCursorPosition();
     }
 
     // Sticky header shadow & Back-to-top on scroll (Throttled via requestAnimationFrame)
@@ -97,6 +224,83 @@ domReady(function () {
                     breakpoint: 480,
                     settings: {
                         slidesToShow: 2
+                    }
+                }
+            ]
+        });
+        jQuery('#bookServicesSlider').slick({
+            centerMode: true,
+            centerPadding: '0px',
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 2000,
+            speed: 400,
+            infinite: true,
+            dots: true,
+            arrows: true,
+            prevArrow: '<button type="button" class="slick-prev"></button>',
+            nextArrow: '<button type="button" class="slick-next"></button>',
+            responsive: [
+                {
+                breakpoint: 992,
+                settings: {
+                    slidesToShow: 1,
+                    centerMode: false
+                }
+                }
+            ]
+            });
+        jQuery('#testimonial_slider').slick({
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 2000,
+            speed: 300,
+            infinite: true,
+            dots: true,
+            arrows: false,
+            pauseOnHover: false,
+            pauseOnFocus: false,
+            responsive: [
+                {
+                    breakpoint: 768,
+                    settings: {
+                        slidesToShow: 2
+                    }
+                },
+                {
+                    breakpoint: 480,
+                    settings: {
+                        slidesToShow: 1
+                    }
+                }
+            ]
+        });
+        jQuery('.trusted-slider').slick({
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 2000,
+            speed: 300,
+            infinite: true,
+            dots: false,
+            arrows: true,
+            prevArrow: '<button type="button" class="slick-prev"><i class="fas fa-arrow-left"></i></button>',
+            nextArrow: '<button type="button" class="slick-next"><i class="fas fa-arrow-right"></i></button>',
+            pauseOnHover: false,
+            pauseOnFocus: false,
+            responsive: [
+                {
+                    breakpoint: 768,
+                    settings: {
+                        slidesToShow: 2
+                    }
+                },
+                {
+                    breakpoint: 480,
+                    settings: {
+                        slidesToShow: 1
                     }
                 }
             ]

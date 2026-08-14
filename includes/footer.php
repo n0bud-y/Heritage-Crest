@@ -3,12 +3,13 @@
     <div class="newsletter-wrapper">
         <div class="container">
             <div class="newsletter-content text-center">
-                <span class="sub-title">NEWSLETTER</span>
-                <h2 class="main-title">STAY CONNECTED WITH THE WORLD OF PUBLISHING</h2>
-                <h3 class="secondary-title">INSIGHTS, TIPS & RESOURCES FOR EVERY AUTHOR</h3>
+                <h3 class="main-sub-title">STAY CONNECTED WITH THE WORLD OF PUBLISHING
+
+</h3>
+                <h2 class="main-title gsap-split-words">Insights, Tips & Resources for Every Author
+</h2>
                 <p class="description">
-                    Stay up-to-date on the latest news, tips, and resources from the world of publishing. Whether you are at the beginning<br>
-                    of your writing career or ready for your next release, we've got you covered!
+                    Stay up-to-date on the latest news, tips, and resources from the world of publishing. Whether you are at the beginning of your writing career or ready for your next release, we've got you covered!
                 </p>
 
                 <form class="newsletter-form" action="#" method="POST">
@@ -36,8 +37,8 @@
                         <h4 class="col-title">YOUR TRUSTED EBOOK PUBLISHING PARTNER</h4>
                         <p class="col-text">
                             With everything from manuscript development and editing to ebook publication and distribution, Heritage Crest Publishing offers assistance to authors in getting their stories out into the world with assurance. Through creativity, editorial skill, and personal attention, we ensure your publishing process is seamless.
-                        </p>
-                        <a href="#" class="btn-gradient btn-sm">
+                         </p>
+                        <a href="contact.php" class="btn-gradient btn-sm">
                             GET STARTED <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>
@@ -111,8 +112,6 @@
                     <a href="#"><i class="fab fa-facebook-f"></i></a>
                     <a href="#"><i class="fab fa-instagram"></i></a>
                     <a href="#"><i class="fab fa-x-twitter"></i></a>
-                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                    <a href="#"><i class="fab fa-youtube"></i></a>
                 </div>
             </div>
         </div>
@@ -132,3 +131,29 @@
         </div>
     </div>
 </footer>
+
+</div>
+
+<!-- ===== /Footer ===== -->
+
+<!-- 1. jQuery (REQUIRED FIRST FOR SLICK) -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- 2. Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- 3. Slick Carousel JS (Loaded AFTER jQuery) -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+<!-- 4. GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<!-- 5. AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- 6. Main JS (Loaded LAST) -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

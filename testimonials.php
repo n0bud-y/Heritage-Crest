@@ -2,6 +2,7 @@
 $pageTitle = 'Testimonials';
 $pageDescription = 'See what authors say about working with Heritage Crest Publishing.';
 include 'includes/header.php';
+include 'includes/inner-banner.php';
 ?>
 
  <section class="testimonial-sec spacing">

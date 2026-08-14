@@ -499,6 +499,72 @@ include 'includes/header.php';
     </div>
 </section>
 
+<section class="blog-sec spacing">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-11 mx-auto text-center">
+                <div class="blog-sec-title">
+                <h3 class="main-sub-title gsap-split-words">OUR BLOG</h3>
+                <h2 class="main-title gsap-split-words">Insights, Tips & Resources for Every Author</h2>
+                <p>Stay up-to-date on the latest news, tips, and resources from the world of publishing. Whether you are at the beginning of your writing career or ready for your next release, we have got you covered!</p>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <?php
+                $blogImage = 'assets/images/Rectangle 40193_compressed.webp';
+                $blogCategory = 'Ghostwriting';
+                $blogDate = 'Dec 28, 2025';
+                $blogAuthor = 'Sarah Mitchell';
+                $blogTitle = 'How to Choose the Right Ghostwriter for Your Book';
+                $blogExcerpt = 'Finding the perfect ghostwriter is one of the most important decisions you will make on your publishing journey. Learn what to look for and how to ensure your voice shines through.';
+                $blogLink = 'blog-single.php';
+                include 'includes/blog-card.php';
+                ?>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <?php
+                $blogImage = 'assets/images/image 1597_compressed.webp';
+                $blogCategory = 'Book Marketing';
+                $blogDate = 'Dec 20, 2025';
+                $blogAuthor = 'Daniel Brooks';
+                $blogTitle = '5 Book Marketing Strategies That Actually Work in 2026';
+                $blogExcerpt = 'The publishing landscape is evolving. Discover the most effective marketing strategies to get your book in front of the right readers and build your author brand.';
+                $blogLink = 'blog-single.php';
+                include 'includes/blog-card.php';
+                ?>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <?php
+                $blogImage = 'assets/images/Group 2085664483.png';
+                $blogCategory = 'Publishing Tips';
+                $blogDate = 'Dec 15, 2025';
+                $blogAuthor = 'Olivia Carter';
+                $blogTitle = 'Ebook vs Paperback: Which Format Is Right for You?';
+                $blogExcerpt = 'Not sure whether to publish your book as an ebook, paperback, or both? We break down the pros and cons of each format to help you make the best choice.';
+                $blogLink = 'blog-single.php';
+                include 'includes/blog-card.php';
+                ?>
+            </div>
+        </div>
+
+        <!-- <div class="row mt-5">
+            <div class="col-lg-12 text-center">
+                <nav aria-label="Blog pagination">
+                    <ul class="pagination blog-pagination justify-content-center">
+                        <li class="page-item disabled"><a class="page-link" href="#" aria-label="Previous"><i class="fas fa-chevron-left"></i></a></li>
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item"><a class="page-link" href="#" aria-label="Next"><i class="fas fa-chevron-right"></i></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div> -->
+    </div>
+</section>
+
   <section class="testimonial-sec spacing">
     <div class="container">
         <!-- Top Section Header -->

@@ -2,6 +2,7 @@
 $pageTitle = 'Services';
 $pageDescription = 'Explore Heritage Crest Publishing services including editing, ghostwriting, publishing, and marketing.';
 include 'includes/header.php';
+include 'includes/inner-banner.php';
 ?>
 
 <section class="services-sec blue-sec spacing">

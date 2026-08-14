@@ -128,7 +128,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                                 <a class="nav-link <?php echo $currentPage === 'testimonials.php' ? 'active' : ''; ?>" href="testimonials.php">Testimonials</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link <?php echo ($currentPage === 'blogs.php' || $currentPage === 'blog-single.php') ? 'active' : ''; ?>" href="blogs.php">Our Blogs</a>
+                                <a class="nav-link <?php echo ($currentPage === 'blogs.php' || $currentPage === 'blog-single.php' || $currentPage === 'blog-single-2.php' || $currentPage === 'blog-single-3.php') ? 'active' : ''; ?>" href="blogs.php">Our Blogs</a>
                             </li>
                             <li class="nav-item">
                                 <a class="nav-link <?php echo $currentPage === 'contact.php' ? 'active' : ''; ?>" href="contact.php">Contact Us</a>

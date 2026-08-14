@@ -2,6 +2,7 @@
 $pageTitle = 'About Heritage Crest Publishing | Professional Book & Ebook Publishing';
 $pageDescription = 'Get to know Heritage Crest Publishing, a professional publishing company specializing in ebook publishing, ghostwriting, editing, book design, and marketing for authors worldwide.'    ;
 include 'includes/header.php';
+include 'includes/inner-banner.php';
 ?>
 
 <section class="about-sec spacing">

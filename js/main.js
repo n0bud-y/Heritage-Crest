@@ -34,20 +34,30 @@ domReady(function () {
     // AOS Init
     if (typeof AOS !== 'undefined') {
         AOS.init({
-            duration: 400,
+            duration: 600,
             easing: 'ease-out-cubic',
             once: true,
-            offset: 40,
+            offset: 60,
             delay: 0,
-            throttleDelay: 0,
-            mirror: true,
-            anchorPlacement: 'top-bottom'
+            throttleDelay: 99,
+            mirror: false,
+            anchorPlacement: 'top-center'
         });
     }
 
     // GSAP + ScrollTrigger
     if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
         gsap.registerPlugin(ScrollTrigger);
+
+        ScrollTrigger.defaults({
+            toggleActions: 'play none none none'
+        });
+
+        ScrollTrigger.addEventListener('refresh', function () {
+            if (typeof AOS !== 'undefined') {
+                AOS.refresh();
+            }
+        });
     }
 
     function initSplitWordAnimations() {
@@ -180,16 +190,7 @@ domReady(function () {
         });
     }
 
-    // Collapse mobile nav on link click
-    document.querySelectorAll('#mainNav .nav-link').forEach(function (link) {
-        link.addEventListener('click', function () {
-            const nav = document.getElementById('mainNav');
-            if (nav && nav.classList.contains('show') && typeof bootstrap !== 'undefined') {
-                const collapseInstance = bootstrap.Collapse.getInstance(nav) || new bootstrap.Collapse(nav);
-                collapseInstance.hide();
-            }
-        });
-    });
+
 
   
 
@@ -233,7 +234,7 @@ domReady(function () {
             centerPadding: '0px',
             slidesToShow: 3,
             slidesToScroll: 1,
-            autoplay: true,
+            autoplay: false,
             autoplaySpeed: 2000,
             speed: 400,
             infinite: true,
@@ -243,11 +244,26 @@ domReady(function () {
             nextArrow: '<button type="button" class="slick-next"></button>',
             responsive: [
                 {
-                breakpoint: 992,
-                settings: {
-                    slidesToShow: 1,
-                    centerMode: false
-                }
+                    breakpoint: 992,
+                    settings: {
+                        slidesToShow: 1,
+                        centerPadding: '110px',
+                        centerMode: true
+                    }
+                },
+                {
+                    breakpoint: 768,
+                    settings: {
+                         slidesToShow: 1,
+                         centerPadding: '84px',
+                    }
+                },
+                {
+                    breakpoint: 575,
+                    settings: {
+                         slidesToShow: 1,
+                         centerPadding: '50px',
+                    }
                 }
             ]
             });
@@ -264,13 +280,13 @@ domReady(function () {
             pauseOnFocus: false,
             responsive: [
                 {
-                    breakpoint: 768,
+                    breakpoint: 992,
                     settings: {
                         slidesToShow: 2
                     }
                 },
                 {
-                    breakpoint: 480,
+                    breakpoint: 768,
                     settings: {
                         slidesToShow: 1
                     }
@@ -292,9 +308,17 @@ domReady(function () {
             pauseOnFocus: false,
             responsive: [
                 {
-                    breakpoint: 768,
+                    breakpoint: 1200,
                     settings: {
                         slidesToShow: 2
+                    }
+                },
+                {
+                    breakpoint: 768,
+                    settings: {
+                        slidesToShow: 1,
+                        centerMode: true,
+                        centerPadding: '40px',
                     }
                 },
                 {

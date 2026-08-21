@@ -25,7 +25,7 @@ include 'includes/inner-banner.php';
             </div>
             <div class="col-lg-12">
                 <div class="main-btns">
-                    <a href="about.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                    <a href="javascript:void(0);" class="btn-secondary" data-bs-toggle="modal" data-bs-target="#quoteModal">Request a Quote <i class="fas fa-chevron-right"></i></a>
                     <a href="about.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
                 </div>
             </div>

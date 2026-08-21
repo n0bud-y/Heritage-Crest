@@ -7,10 +7,19 @@ include 'includes/inner-banner.php';
 
 <section class="blog-sec spacing-top">
     <div class="container">
+         <div class="row">
+            <div class="col-lg-11 mx-auto text-center">
+                <div class="blog-sec-title">
+                <h3 class="main-sub-title gsap-split-words">OUR BLOG</h3>
+                <h2 class="main-title gsap-split-words">Insights, Tips & Resources for Every Author</h2>
+                <p>Stay up-to-date on the latest news, tips, and resources from the world of publishing. Whether you are at the beginning of your writing career or ready for your next release, we have got you covered!</p>
+                </div>
+            </div>
+        </div>
         <div class="row g-4">
             <div class="col-lg-4 col-md-6">
                 <?php
-                $blogImage = 'assets/images/Rectangle 40193_compressed.webp';
+                $blogImage = 'assets/images/80222.jpg';
                 $blogCategory = 'Author Mindset';
                 $blogDate = 'Jan 5, 2026';
                 $blogAuthor = 'Heritage Crest Editorial';
@@ -22,7 +31,7 @@ include 'includes/inner-banner.php';
             </div>
             <div class="col-lg-4 col-md-6">
                 <?php
-                $blogImage = 'assets/images/image 1597_compressed.webp';
+                $blogImage = 'assets/images/63192.jpg';
                 $blogCategory = 'Publishing Tips';
                 $blogDate = 'Jan 12, 2026';
                 $blogAuthor = 'Heritage Crest Editorial';
@@ -34,7 +43,7 @@ include 'includes/inner-banner.php';
             </div>
             <div class="col-lg-4 col-md-6">
                 <?php
-                $blogImage = 'assets/images/Group 2085664483.png';
+                $blogImage = 'assets/images/21321.jpg';
                 $blogCategory = 'Book Design';
                 $blogDate = 'Jan 20, 2026';
                 $blogAuthor = 'Heritage Crest Editorial';

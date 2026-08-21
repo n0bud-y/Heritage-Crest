@@ -1,6 +1,6 @@
     <div class="blog-card" data-aos="fade-up">
         <div class="blog-card-image">
-            <img src="<?php echo isset($blogImage) ? $blogImage : 'assets/images/Rectangle 40193_compressed.webp'; ?>" alt="<?php echo isset($blogTitle) ? $blogTitle : 'Blog Post'; ?>">
+            <img src="<?php echo isset($blogImage) ? $blogImage : 'assets/images/blog-card-image.jpg'; ?>" alt="<?php echo isset($blogTitle) ? $blogTitle : 'Blog Post'; ?>">
             <span class="blog-category"><?php echo isset($blogCategory) ? $blogCategory : 'Publishing Tips'; ?></span>
         </div>
         <div class="blog-card-content">

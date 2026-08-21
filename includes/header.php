@@ -39,6 +39,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
 
     <!-- Theme CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
     <div id="pagePreloader" class="page-preloader" aria-hidden="true">
@@ -91,15 +92,11 @@ $currentPage = basename($_SERVER['PHP_SELF']);
     <!-- Main Nav -->
     <nav class="navbar navbar-expand-lg navbar-dark main-nav">
         <div class="container">
-            <a class="navbar-brand d-lg-none" href="index.php">
-                <img src="assets/images/logo.png" alt="Heritage Crest Publishing">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="mainNav">
+          
+         
+            <div class=" navbar-collapse" id="mainNav">
                 <div class="row align-items-center w-100 gy-3">
-                    <div class="col-lg-4">
+                    <div class="col-xxl-4 col-xl-5 col-lg-5 d-none d-xl-block">
                         <ul class="navbar-nav main-nav-left">
                             <li class="nav-item">
                                 <a class="nav-link <?php echo $currentPage === 'index.php' ? 'active' : ''; ?>" href="index.php">Home</a>
@@ -107,22 +104,127 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                             <li class="nav-item">
                                 <a class="nav-link <?php echo $currentPage === 'about.php' ? 'active' : ''; ?>" href="about.php">About Us</a>
                             </li>
-                            <li class="nav-item">
-                                <a class="nav-link <?php echo $currentPage === 'services.php' ? 'active' : ''; ?>" href="services.php">Services</a>
+                            <li class="nav-item dropdown-has-menu">
+                                <a class="nav-link dropdown-toggle-link <?php echo (in_array($currentPage, ['services.php', 'professional-ebook-publishing.php', 'book-ghostwriting.php', 'manuscript-editing.php', 'book-cover-design.php', 'ebook-formatting.php', 'book-marketing.php', 'amazon-kdp-publishing.php', 'audiobook-production.php', 'author-website.php'])) ? 'active' : ''; ?>" href="services.php">
+                                    Services <i class="fas fa-chevron-down nav-chevron ms-1"></i>
+                                </a>
+                                <div class="services-dropdown-menu">
+                                    <ul class="services-dropdown-list">
+                                        <li>
+                                            <a href="book-ghostwriting.php" class="services-dropdown-item">
+                                                <div class="service-icon-box">
+                                                    <i class="fas fa-user-edit"></i>
+                                                </div>
+                                                <div class="service-content">
+                                                    <span class="service-title">Book Ghostwriting</span>
+                                                    <span class="service-desc">Turn your ideas into a professionally written manuscript</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="manuscript-editing.php" class="services-dropdown-item">
+                                                <div class="service-icon-box">
+                                                    <i class="fas fa-file-signature"></i>
+                                                </div>
+                                                <div class="service-content">
+                                                    <span class="service-title">Manuscript Editing</span>
+                                                    <span class="service-desc">Refine clarity, structure, and preserve author voice</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="book-cover-design.php" class="services-dropdown-item">
+                                                <div class="service-icon-box">
+                                                    <i class="fas fa-palette"></i>
+                                                </div>
+                                                <div class="service-content">
+                                                    <span class="service-title">Cover Design</span>
+                                                    <span class="service-desc">Custom artwork designed to hook readers</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="ebook-formatting.php" class="services-dropdown-item">
+                                                <div class="service-icon-box">
+                                                    <i class="fas fa-align-left"></i>
+                                                </div>
+                                                <div class="service-content">
+                                                    <span class="service-title">Ebook Formatting</span>
+                                                    <span class="service-desc">Optimized for Kindle, EPUB & all platforms</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="professional-ebook-publishing.php" class="services-dropdown-item">
+                                                <div class="service-icon-box">
+                                                    <i class="fas fa-book-open"></i>
+                                                </div>
+                                                <div class="service-content">
+                                                    <span class="service-title">Ebook Publishing</span>
+                                                    <span class="service-desc">End-to-end publishing & global distribution</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="amazon-kdp-publishing.php" class="services-dropdown-item">
+                                                <div class="service-icon-box">
+                                                    <i class="fab fa-amazon"></i>
+                                                </div>
+                                                <div class="service-content">
+                                                    <span class="service-title">Amazon KDP</span>
+                                                    <span class="service-desc">Expert KDP setup, metadata & launch strategy</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="audiobook-production.php" class="services-dropdown-item">
+                                                <div class="service-icon-box">
+                                                    <i class="fas fa-headphones"></i>
+                                                </div>
+                                                <div class="service-content">
+                                                    <span class="service-title">Audiobook Production</span>
+                                                    <span class="service-desc">Professional narration & audio mastering</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="book-marketing.php" class="services-dropdown-item">
+                                                <div class="service-icon-box">
+                                                    <i class="fas fa-bullhorn"></i>
+                                                </div>
+                                                <div class="service-content">
+                                                    <span class="service-title">Book Marketing</span>
+                                                    <span class="service-desc">Strategic promotion & author brand visibility</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="author-website.php" class="services-dropdown-item">
+                                                <div class="service-icon-box">
+                                                    <i class="fas fa-globe"></i>
+                                                </div>
+                                                <div class="service-content">
+                                                    <span class="service-title">Author Website</span>
+                                                    <span class="service-desc">Custom website to showcase your books & brand</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
                             </li>
                             <li class="nav-item">
                                 <a class="nav-link <?php echo $currentPage === 'books.php' ? 'active' : ''; ?>" href="javascript:;">Portfolio</a>
                             </li>
                         </ul>
                     </div>
-                    <div class="col-lg-4">
+                    <div class="col-xxl-4 col-xl-2 col-lg-4">
                         <div class="logo-wrapper">
                             <a class="navbar-brand-logo" href="index.php">
                                 <img src="assets/images/logo.png" alt="Heritage Crest Publishing">
                             </a>
                         </div>
                     </div>
-                    <div class="col-lg-4">
+                    <div class="col-xxl-4 col-xl-5 col-lg-5 d-none d-xl-block">
                         <ul class="navbar-nav main-nav-right justify-content-lg-end">
                             <li class="nav-item">
                                 <a class="nav-link <?php echo $currentPage === 'testimonials.php' ? 'active' : ''; ?>" href="testimonials.php">Testimonials</a>
@@ -135,6 +237,16 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                             </li>
                         </ul>
                     </div>
+
+                            <!-- Responsive Menu Button  -->
+                      <div class=" col-md-12 d-xl-none col-sm-12 col-1x2">
+                            <div class="responsive-btn ">
+                                <a href="javascript:;" class="open-menu">
+                                    <i class="fas fa-bars"></i>
+                                </a>
+                            </div>
+                    </div>
+      
                 </div>
             </div>
         </div>

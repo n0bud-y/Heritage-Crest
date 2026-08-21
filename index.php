@@ -13,36 +13,36 @@ include 'includes/header.php';
         <div class="container">
             <div class="row">
 
-                <div class="col-xxl-5">
+                <div class="col-xxl-5 col-xl-6 col-lg-6">
                     <div class="banner-content">
-                        <h4 class="banner-sub-title" data-aos="fade-right">Start Your Publishing Journey With Heritage Crest Publishing</h4>
-                        <h1 class="banner-title" data-aos="fade-right">Professional Ebook Publishing, Ghostwriting <div class="highlight-text"> & Book Marketing | Heritage Crest </div> Publishing</h1>
-                        <p class="banner-description" data-aos="fade-right" >Looking for professional ebook publishing? Heritage Crest Publishing offers ghostwriting, manuscript editing, book cover design, Amazon KDP publishing, audiobook production, and book marketing tailored to your publishing goals.</p>
-                        <h3 class="banner-sub-heading" data-aos="fade-right">Your Story Deserves to Leave a Lasting Mark</h3>
-                        <p class="banner-text" data-aos="fade-right" data-aos-delay="300">
+                        <h4 class="banner-sub-title" >Start Your Publishing Journey With Heritage Crest Publishing</h4>
+                        <h1 class="banner-title" >Professional Ebook Publishing, Ghostwriting <div class="highlight-text"> & Book Marketing | Heritage Crest </div> Publishing</h1>
+                        <p class="banner-description"  >Looking for professional ebook publishing? Heritage Crest Publishing offers ghostwriting, manuscript editing, book cover design, Amazon KDP publishing, audiobook production, and book marketing tailored to your publishing goals.</p>
+                        <h3 class="banner-sub-heading" >Your Story Deserves to Leave a Lasting Mark</h3>
+                        <p class="banner-text" >
                             Every author writes for a reason: to motivate, inform, leave behind a legacy, or merely share their stories. Let us assist you in creating an outstanding professional publication from your manuscript through our unique editorial skills and publishing guidance.
                         </p>
                         <ul class="banner-points">
-                            <li data-aos="fade-up" data-aos-delay="400">
+                            <li >
                                 <img src="assets/icons/Mask group (9).png" alt="Check Icon">
                                 <span>Professional Ebook Publishing</span>
                             </li>
-                            <li data-aos="fade-up" data-aos-delay="500">
+                            <li >
                                 <img src="assets/icons/Mask group (9).png" alt="Check Icon">
                                 <span>Ghostwriting & Manuscript Editing</span>
                             </li>
-                            <li data-aos="fade-up" data-aos-delay="600">
+                            <li >
                                 <img src="assets/icons/Mask group (9).png" alt="Check Icon">
                                 <span>Book Cover Design & Audiobook Production</span>
                             </li>
                         </ul>
-                        <div class="banner-btns" data-aos="fade-up" data-aos-delay="200">
-                            <a href="services.php" class="btn-secondary ">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                        <div class="banner-btns" >
+                            <a href="javascript:void(0);" class="btn-secondary" data-bs-toggle="modal" data-bs-target="#quoteModal">Request a Quote <i class="fas fa-chevron-right"></i></a>
                             <a href="contact.php" class="btn-primary ">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
                         </div>
                     </div>
                 </div>
-                <div class="col-xxl-7">
+                <div class="col-xxl-7 col-xl-6 col-lg-6">
                     <div class="banner-right-main">
                         <div class="banner-girl-image" >
                             <img src="assets/images/banner-girl.png" alt="Heritage Crest Publishing">
@@ -71,7 +71,7 @@ include 'includes/header.php';
 
 <div class="sponsors">
     <div class="sponsor-slider">
-        <div class="brand-logo"><img src="assets/images/Group 1707487937_compressed.webp" alt="Brand Logo 1"></div> 
+        <div class="brand-logo"><img src="assets/images/Group 1707487943_compressed.webp" alt="Brand Logo 1"></div> 
         <div class="brand-logo"><img src="assets/images/Group 1707487940_compressed.webp" alt="Brand Logo 2"></div> 
         <div class="brand-logo"><img src="assets/images/Group 1707487941_compressed.webp" alt="Brand Logo 3"></div> 
         <div class="brand-logo"><img src="assets/images/Group 1707487942_compressed.webp" alt="Brand Logo 4"></div> 
@@ -79,15 +79,15 @@ include 'includes/header.php';
         <div class="brand-logo"><img src="assets/images/Group 1707487944_compressed.webp" alt="Brand Logo 6"></div> 
         <div class="brand-logo"><img src="assets/images/Mask group (1)_compressed.webp" alt="Brand Logo 7"></div> 
         <div class="brand-logo"><img src="assets/images/Mask group_compressed.webp" alt="Brand Logo 8"></div> 
-        <!-- Added 9th item so infinite scroll works smoothly with slidesToShow: 7 -->
-        <div class="brand-logo"><img src="assets/images/Group 1707487937_compressed.webp" alt="Brand Logo 9"></div> 
+        <!-- Added 9th item so infinite scroll works smoothly with slidesToShow: 7 --> 
+        <div class="brand-logo"><img src="assets/images/Group 1707487942_compressed.webp" alt="Brand Logo 4"></div>
     </div>
 </div>
-
+                                                                                                                                                    
 <section class="about-sec spacing">
     <div class="container">
         <div class="row">
-            <div class="col-6">
+            <div class="col-xl-6 col-lg-6 col-md-12">
                 <div class="about-image-main">
                     <img src="assets/images/about-shape-1.png" class="about-shape-1" alt="">
                     <img src="assets/images/about-shape-2.png" class="about-shape-2" alt="">
@@ -96,7 +96,7 @@ include 'includes/header.php';
                     <img src="assets/images/about-main-images.png" class="main-image" alt="">
                 </div>
             </div>
-            <div class="col-lg-6">
+            <div class="col-xl-6 col-lg-6 col-md-12">
                 <div class="about-content">
                     <h3 class="main-sub-title">
                         About Brand
@@ -135,7 +135,7 @@ include 'includes/header.php';
                         </div>
                     </div>
                     <div class="main-btns">
-                        <a href="about.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                        <a href="javascript:void(0);" class="btn-secondary" data-bs-toggle="modal" data-bs-target="#quoteModal">Request a Quote <i class="fas fa-chevron-right"></i></a>
                         <a href="about.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
                     </div>
                 </div>
@@ -144,7 +144,7 @@ include 'includes/header.php';
     </div>
 </section>
 
-<section class="services-sec blue-sec spacing">
+<section class="services-sec blue-sec spacing"> 
     <div class="container">
         <div class="row">
             <div class="col-12">
@@ -164,7 +164,7 @@ include 'includes/header.php';
             </div>
             <div class="col-lg-12">
                 <div class="main-btns">
-                    <a href="about.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                    <a href="javascript:void(0);" class="btn-secondary" data-bs-toggle="modal" data-bs-target="#quoteModal">Request a Quote <i class="fas fa-chevron-right"></i></a>
                     <a href="about.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
                 </div>
             </div>
@@ -185,6 +185,7 @@ include 'includes/header.php';
                     </h2>
 
                     <div class="publishing-content-main">
+                        
                         <div class="publishing-content-images" data-aos="fade-right">
                             <img src="assets/images/Rectangle 40193_compressed.webp" alt="">
                         </div>
@@ -192,12 +193,12 @@ include 'includes/header.php';
                             <p>The process of publishing does not have to be daunting. We make everything easy through good communication and experts who will guide you right through the process from manuscript to finished ebook.</p>
                             <ul class="points">
                                 <li> <img src="assets/images/Group 1707491350.png" alt="Check"> A publishing process built around your goals
-</li>
+                                </li>
                                 <li> <img src="assets/images/Group 1707491350.png" alt="Check"> Experienced professionals who value your voice</li>
                                 <li> <img src="assets/images/Group 1707491350.png" alt="Check"> Comprehensive range of publishing services</li>
                             </ul>
                             <div class="main-btns">
-                                <a href="services.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                                <a href="javascript:void(0);" class="btn-secondary" data-bs-toggle="modal" data-bs-target="#quoteModal">Request a Quote <i class="fas fa-chevron-right"></i></a>
                                 <a href="services.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
                             </div>
                         </div>
@@ -248,7 +249,7 @@ include 'includes/header.php';
                 Your First Book Publishing Package
             </h2>
             <div class="main-btns">
-                <a href="services.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                <a href="javascript:void(0);" class="btn-secondary" data-bs-toggle="modal" data-bs-target="#quoteModal">Request a Quote <i class="fas fa-chevron-right"></i></a>
                 <a href="services.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
             </div>
         </div>
@@ -273,7 +274,7 @@ include 'includes/header.php';
             </div>
             <div class="col-lg-12">
                 <div class="main-btns">
-                    <a href="services.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                    <a href="javascript:void(0);" class="btn-secondary" data-bs-toggle="modal" data-bs-target="#quoteModal">Request a Quote <i class="fas fa-chevron-right"></i></a>
                     <a href="services.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
                 </div>
             </div>
@@ -293,7 +294,7 @@ include 'includes/header.php';
                 <img src="assets/images/image 1618_compressed.webp" alt="" class="card-icon">
                 <h4>Consultation</h4>
                 <p>Let us begin with your story. We will talk about your thoughts, provide answers to your questions, and develop a publishing strategy that will fit your needs.
-</p>
+                 </p>
                 <div class="card-hidden-btn">
                     <a href="javascript:;" class="btn-primary">Reqest a quote</a>
                 </div>
@@ -330,6 +331,25 @@ include 'includes/header.php';
                 </div>
             </div>
         </div>
+
+        <!-- ============= Reapeat Slider ================= -->
+
+        <div class="trusted-card">
+            <div class="trusted-card-images">
+                <img src="assets/images/Rectangle 34624319 (8).png">
+            </div>
+            <div class="trusted-card-content">
+                <div class="wrapper">
+                <img src="assets/images/image 1618_compressed.webp" alt="" class="card-icon">
+                <h4>Consultation</h4>
+                <p>Let us begin with your story. We will talk about your thoughts, provide answers to your questions, and develop a publishing strategy that will fit your needs.
+                 </p>
+                <div class="card-hidden-btn">
+                    <a href="javascript:;" class="btn-primary">Reqest a quote</a>
+                </div>
+                </div>
+            </div>
+        </div>
         <div class="trusted-card">
             <div class="trusted-card-images">
                 <img src="assets/images/Rectangle 34624319 (5)_compressed.webp">
@@ -345,19 +365,36 @@ include 'includes/header.php';
                 </div>
             </div>
         </div>
+        <div class="trusted-card">
+            <div class="trusted-card-images">
+                <img src="assets/images/Rectangle 34624319 (7).png">
+            </div>
+            <div class="trusted-card-content">
+                <div class="wrapper">
+                    <img src="assets/images/image 1618 (2)_compressed.webp" alt="" class="card-icon">
+                    <h4>Manuscript Development</h4>
+                    <p>We help shape your ideas into their strongest form through thoughtful editing, constructive feedback, and careful attention to every chapter.</p>
+                    <div class="card-hidden-btn">
+                        <a href="javascript:;" class="btn-primary">Reqest a quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
     </div>
     <div class="container">
         <div class="row">
-            <div class="col-lg-5">
+            <div class="col-xxl-5 col-xl-6 col-lg-6">
                 <div class="trust-content">
                     <h3 class="main-sub-title ">Stories Created for Every Reader</h3>
                     <h2 class="main-title gsap-split-words">Built on Quality. Guided by Trust. Driven by Your Success.
-</h2>
+    </h2>
                     <p>Publication is a collective effort and every author deserves someone they can truly depend on. Right from your initial consultation to publication of your ebook, we provide you with the right mix of precision in editing, clear communication, and appropriate guidance.</p>
                     <p>Your manuscript will be treated with the utmost level of confidentiality; every decision will be taken considering your objective and all milestones will be achieved with similar dedication.</p>
                 </div>
             </div>
-            <div class="col-lg-7"></div>
+            <div class="col-xxl-7 col-xl-6 col-lg-6"></div>
         </div>
         <div class="faqs-sec spacing-top">
             <div class="row">
@@ -513,42 +550,47 @@ include 'includes/header.php';
         <div class="row g-4">
             <div class="col-lg-4 col-md-6">
                 <?php
-                $blogImage = 'assets/images/Rectangle 40193_compressed.webp';
-                $blogCategory = 'Ghostwriting';
-                $blogDate = 'Dec 28, 2025';
-                $blogAuthor = 'Sarah Mitchell';
-                $blogTitle = 'How to Choose the Right Ghostwriter for Your Book';
-                $blogExcerpt = 'Finding the perfect ghostwriter is one of the most important decisions you will make on your publishing journey. Learn what to look for and how to ensure your voice shines through.';
+                $blogImage = 'assets/images/80222.jpg';
+                $blogCategory = 'Author Mindset';
+                $blogDate = 'Jan 5, 2026';
+                $blogAuthor = 'Heritage Crest Editorial';
+                $blogTitle = 'How Successful Authors Think Differently About Publishing';
+                $blogExcerpt = 'Finishing a manuscript is a remarkable achievement. It takes months and even years of commitment, imagination, and rewrites. For many authors, it is the culmination of all their efforts. The truth is that this is just the starting point. One of the main things that set an amateur writer apart from a bestselling author is not their talent, skills or style of writing. It is the perception of what publishing means.';
                 $blogLink = 'blog-single.php';
                 include 'includes/blog-card.php';
                 ?>
             </div>
             <div class="col-lg-4 col-md-6">
                 <?php
-                $blogImage = 'assets/images/image 1597_compressed.webp';
-                $blogCategory = 'Book Marketing';
-                $blogDate = 'Dec 20, 2025';
-                $blogAuthor = 'Daniel Brooks';
-                $blogTitle = '5 Book Marketing Strategies That Actually Work in 2026';
-                $blogExcerpt = 'The publishing landscape is evolving. Discover the most effective marketing strategies to get your book in front of the right readers and build your author brand.';
-                $blogLink = 'blog-single.php';
-                include 'includes/blog-card.php';
-                ?>
-            </div>
-            <div class="col-lg-4 col-md-6">
-                <?php
-                $blogImage = 'assets/images/Group 2085664483.png';
+                $blogImage = 'assets/images/63192.jpg';
                 $blogCategory = 'Publishing Tips';
-                $blogDate = 'Dec 15, 2025';
-                $blogAuthor = 'Olivia Carter';
-                $blogTitle = 'Ebook vs Paperback: Which Format Is Right for You?';
-                $blogExcerpt = 'Not sure whether to publish your book as an ebook, paperback, or both? We break down the pros and cons of each format to help you make the best choice.';
-                $blogLink = 'blog-single.php';
+                $blogDate = 'Jan 12, 2026';
+                $blogAuthor = 'Heritage Crest Editorial';
+                $blogTitle = 'Ebook vs Paperback: Which Should You Publish First?';
+                $blogExcerpt = 'One of the first decisions authors face after completing a manuscript is choosing the right publishing format. Would you choose to publish your book in ebook format, print your book into paperback or do both at once? Selecting the more commonly used option is definitely not the best way to proceed. You have to think about your goals, your target audience, budget and the experience that you want your reader to have.';
+                $blogLink = 'blog-single-2.php';
+                include 'includes/blog-card.php';
+                ?>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <?php
+                $blogImage = 'assets/images/21321.jpg';
+                $blogCategory = 'Book Design';
+                $blogDate = 'Jan 20, 2026';
+                $blogAuthor = 'Heritage Crest Editorial';
+                $blogTitle = 'The Hidden Psychology Behind Great Book Covers';
+                $blogExcerpt = 'Most readers would like to believe they never judge a book by its cover. Yet the reality is quite different. Before a reader scans the title, reads the synopsis, or downloads a sample chapter, they notice the cover. They will be forming their first opinion about the book, its genre, quality and overall worthiness within just a few seconds of looking at it.';
+                $blogLink = 'blog-single-3.php';
                 include 'includes/blog-card.php';
                 ?>
             </div>
         </div>
-
+        <div class="col-lg-12 text-center mt-5">
+            <div class="main-btns">
+                <a href="blogs.php" class="btn-secondary">View All <i class="fas fa-chevron-right"></i></a>
+                <a href="services.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
         <!-- <div class="row mt-5">
             <div class="col-lg-12 text-center">
                 <nav aria-label="Blog pagination">
@@ -574,7 +616,7 @@ include 'includes/header.php';
                 <h2 class="main-title gsap-split-words">HEAR FROM OUR HAPPY AUTHORS ABOUT THEIR SUCCESS</h2>
             </div>
             <div class="col-lg-4 text-lg-end">
-                <a href="#" class="btn-gradient">
+                <a href="contact.php" class="btn-gradient">
                     REQUEST A QUOTE <i class="fas fa-chevron-right"></i>
                 </a>
             </div>
@@ -583,7 +625,7 @@ include 'includes/header.php';
         <!-- Middle Stats Bar -->
         <div class="stats-bar mb-5">
             <div class="row align-items-center">
-                <div class="col-lg-5 col-md-5 mb-3 mb-md-0">
+                <div class="col-lg-5 col-md-12 mb-3 mb-md-0">
                     <div class="authors-badge">
                         <div class="avatar-group">
                             <img src="assets/images/Ellipse 2892_compressed.webp" alt="Author" class="avatar">
@@ -595,12 +637,12 @@ include 'includes/header.php';
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-5 col-md-4 mb-3 mb-md-0 text-center text-md-start">
+                <div class="col-lg-5 col-md-9 col-sm-9 mb-3 mb-md-0 text-center text-md-start">
                     <p class="stats-desc">
                         The greatest compliment we receive is an author returning with their next manuscript. It is our honor to create long-term relationships through integrity, high-quality publishing, and consistent support.
                     </p>
                 </div>
-                <div class="col-lg-2 col-md-3 text-center text-md-end">
+                <div class="col-lg-2 col-md-3 col-sm-3 text-center text-md-end">
                     <div class="rating-box">
                         <div class="rating-score">
                             <i class="fas fa-star"></i>
@@ -726,7 +768,7 @@ include 'includes/header.php';
   <section class="cta-sec blue-sec spacing">
     <div class="container">
         <div class="row">
-            <div class="col-lg-5">
+            <div class="col-xxl-5 col-xl-6 col-lg-6">
                 <div class="cta-content">
                     <h3 class="main-sub-title">
                         HERITAGE CREST PUBLISHING
@@ -734,13 +776,13 @@ include 'includes/header.php';
                     <h2 class="main-title gsap-split-words">START YOUR PUBLISHING JOURNEY WITH 50% OFF</h2>
                     <p>Don't let the process of publishing your book become a compromise on its quality. Make the most out of our special offer of 50% off and get all the help that you need in editing and publishing your work.</p>
                     <div class="main-btns">
-                        <a href="services.php" class="btn-secondary">Request a Quote <i class="fas fa-chevron-right"></i></a>
+                        <a href="javascript:void(0);" class="btn-secondary" data-bs-toggle="modal" data-bs-target="#quoteModal">Request a Quote <i class="fas fa-chevron-right"></i></a>
                         <a href="services.php" class="btn-primary">Talk to a Publishing Expert <i class="fas fa-chevron-right"></i></a>
                     </div>
                 </div>
             </div>
 
-            <div class="col-lg-7">
+            <div class="col-xxl-7 col-xl-6 col-lg-6">
                 <!-- <div class="cta-image-main">
                     <div class="cta-book-bg">
                         <img src="assets/images/Group 1707491164_compressed.webp">
@@ -775,3 +817,4 @@ include 'includes/header.php';
   <?php include 'includes/footer.php'; ?>
   
  
+  

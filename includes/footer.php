@@ -32,7 +32,7 @@
         <div class="container">
             <div class="row">
                 <!-- Column 1: About Partner -->
-                <div class="col-lg-5 col-md-6 mb-4 mb-lg-0">
+                <div class="col-lg-5 col-md-12 mb-4 mb-lg-0">
                     <div class="footer-col">
                         <h4 class="col-title">YOUR TRUSTED EBOOK PUBLISHING PARTNER</h4>
                         <p class="col-text">
@@ -46,7 +46,7 @@
                 <div class="col-lg-7">
                     <div class="row">
                         <!-- Column 2: Digital & Online Services -->
-                        <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 p-0">
+                        <div class="col-lg-4 col-md-12 mb-4 mb-lg-0 p-0">
                             <div class="footer-col">
                                 <h4 class="col-title">DIGITAL & ONLINE SERVICES</h4>
                                 <ul class="footer-links">
@@ -61,7 +61,7 @@
                         </div>
 
                         <!-- Column 3: Design & Publishing -->
-                        <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 p-0">
+                        <div class="col-lg-4 col-md-12 mb-4 mb-lg-0 p-0">
                             <div class="footer-col">
                                 <h4 class="col-title">DESIGN & PUBLISHING</h4>
                                 <ul class="footer-links">
@@ -76,7 +76,7 @@
                         </div>
 
                         <!-- Column 4: Writing & Editing -->
-                        <div class="col-lg-4 col-md-6 p-0">
+                        <div class="col-lg-4 col-md-12 p-0">
                             <div class="footer-col">
                                 <h4 class="col-title">WRITING & EDITING</h4>
                                 <ul class="footer-links">
@@ -123,14 +123,18 @@
             <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
                 <p class="copyright-text">Copyright &copy; 2026 Heritage Crest Publishing - All Right Reserved.</p>
                 <div class="legal-links">
-                    <a href="#">Term & Condition</a>
+                    <a href="terms-conditions.php">Term & Condition</a>
                     <span class="sep">|</span>
-                    <a href="#">Privacy Policy</a>
+                    <a href="privacy-policy.php">Privacy Policy</a>
                 </div>
             </div>
         </div>
     </div>
 </footer>
+
+<!-- Madal -->
+
+
 
 </div>
 
@@ -154,6 +158,47 @@
 
 <!-- 6. Main JS (Loaded LAST) -->
 <script src="js/main.js"></script>
+
+<!-- Quote Modal -->
+<div class="modal fade" id="quoteModal" tabindex="-1" aria-labelledby="quoteModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0 pt-4 px-4">
+        <h5 class="modal-title" id="quoteModalLabel">Request a Quote</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body px-4 pb-4">
+        <form class="quote-form" action="#" method="POST">
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label for="quoteName" class="form-label">Your Name (Required)</label>
+              <input type="text" class="form-control" id="quoteName" required>
+            </div>
+            <div class="col-md-6 mb-3">
+              <label for="quotePhone" class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" id="quotePhone">
+            </div>
+            <div class="col-md-6 mb-3">
+              <label for="quoteEmail" class="form-label">Email (Required)</label>
+              <input type="email" class="form-control" id="quoteEmail" required>
+            </div>
+            <div class="col-md-6 mb-3">
+              <label for="quoteAddress" class="form-label">Address (optional)</label>
+              <input type="text" class="form-control" id="quoteAddress">
+            </div>
+            <div class="col-12 mb-4">
+              <label for="quoteMessage" class="form-label">Message...</label>
+              <textarea class="form-control" id="quoteMessage" rows="4"></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn-submit">GET STARTED</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
 
 </body>
 </html>

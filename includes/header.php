@@ -241,15 +241,78 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                             <!-- Responsive Menu Button  -->
                       <div class=" col-md-12 d-xl-none col-sm-12 col-1x2">
                             <div class="responsive-btn ">
-                                <a href="javascript:;" class="open-menu">
+                                <a href="javascript:;" class="open-menu" id="mobileMenuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
                                     <i class="fas fa-bars"></i>
                                 </a>
                             </div>
                     </div>
-      
+
                 </div>
             </div>
         </div>
     </nav>
+
+    <!-- ===== Mobile Menu ===== -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <a class="mobile-menu-logo" href="index.php">
+                <img src="assets/images/logo.png" alt="Heritage Crest Publishing">
+            </a>
+            <button type="button" class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li class="nav-item">
+                <a class="nav-link <?php echo $currentPage === 'index.php' ? 'active' : ''; ?>" href="index.php">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link <?php echo $currentPage === 'about.php' ? 'active' : ''; ?>" href="about.php">About Us</a>
+            </li>
+            <li class="nav-item mobile-dropdown-has-menu">
+                <div class="mobile-dropdown-toggle-row">
+                    <a class="nav-link <?php echo (in_array($currentPage, ['services.php', 'professional-ebook-publishing.php', 'book-ghostwriting.php', 'manuscript-editing.php', 'book-cover-design.php', 'ebook-formatting.php', 'book-marketing.php', 'amazon-kdp-publishing.php', 'audiobook-production.php', 'author-website.php'])) ? 'active' : ''; ?>" href="services.php">Services</a>
+                    <button type="button" class="mobile-dropdown-toggle" aria-expanded="false" aria-label="Toggle services submenu">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+                <ul class="mobile-dropdown-menu">
+                    <li><a href="book-ghostwriting.php"><i class="fas fa-user-edit"></i> Book Ghostwriting</a></li>
+                    <li><a href="manuscript-editing.php"><i class="fas fa-file-signature"></i> Manuscript Editing</a></li>
+                    <li><a href="book-cover-design.php"><i class="fas fa-palette"></i> Cover Design</a></li>
+                    <li><a href="ebook-formatting.php"><i class="fas fa-align-left"></i> Ebook Formatting</a></li>
+                    <li><a href="professional-ebook-publishing.php"><i class="fas fa-book-open"></i> Ebook Publishing</a></li>
+                    <li><a href="amazon-kdp-publishing.php"><i class="fab fa-amazon"></i> Amazon KDP</a></li>
+                    <li><a href="audiobook-production.php"><i class="fas fa-headphones"></i> Audiobook Production</a></li>
+                    <li><a href="book-marketing.php"><i class="fas fa-bullhorn"></i> Book Marketing</a></li>
+                    <li><a href="author-website.php"><i class="fas fa-globe"></i> Author Website</a></li>
+                </ul>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link <?php echo $currentPage === 'books.php' ? 'active' : ''; ?>" href="javascript:;">Portfolio</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link <?php echo $currentPage === 'testimonials.php' ? 'active' : ''; ?>" href="testimonials.php">Testimonials</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link <?php echo ($currentPage === 'blogs.php' || $currentPage === 'blog-single.php' || $currentPage === 'blog-single-2.php' || $currentPage === 'blog-single-3.php') ? 'active' : ''; ?>" href="blogs.php">Our Blogs</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link <?php echo $currentPage === 'contact.php' ? 'active' : ''; ?>" href="contact.php">Contact Us</a>
+            </li>
+        </ul>
+        <div class="mobile-menu-footer">
+            <a href="tel:+12345678901" class="top-bar-phone">
+                <span class="top-bar-phone-icon"><i class="fas fa-phone-alt"></i></span>
+                +1 (234) 567 8901
+            </a>
+            <a href="contact.php" class="btn-chat">
+                Chat Now
+                <span class="btn-chat-arrow"><i class="fas fa-arrow-right"></i></span>
+            </a>
+        </div>
+    </div>
+    <!-- ===== /Mobile Menu ===== -->
 </header>
 <!-- ===== /Header ===== -->

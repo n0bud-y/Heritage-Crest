@@ -678,7 +678,9 @@ top: 660px;
         height: 1040px;
     }
 
-
+    .book-grid .book-card, .book-card.medium, .book-card.large {
+        max-width: 240px;
+    }
 
 
 

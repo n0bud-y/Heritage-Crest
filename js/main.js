@@ -190,6 +190,82 @@ domReady(function () {
         });
     }
 
+    // Mobile Menu
+    const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+    const mobileMenuClose = document.getElementById('mobileMenuClose');
+    const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    function setToggleIcon(isOpen) {
+        if (!mobileMenuToggle) return;
+        const icon = mobileMenuToggle.querySelector('i');
+        if (!icon) return;
+        icon.classList.toggle('fa-bars', !isOpen);
+        icon.classList.toggle('fa-times', isOpen);
+    }
+
+    function openMobileMenu() {
+        if (!mobileMenu) return;
+        mobileMenu.classList.add('active');
+        if (mobileMenuOverlay) mobileMenuOverlay.classList.add('active');
+        document.body.classList.add('mobile-menu-open');
+        if (mobileMenuToggle) mobileMenuToggle.setAttribute('aria-expanded', 'true');
+        setToggleIcon(true);
+    }
+
+    function closeMobileMenu() {
+        if (!mobileMenu) return;
+        mobileMenu.classList.remove('active');
+        if (mobileMenuOverlay) mobileMenuOverlay.classList.remove('active');
+        document.body.classList.remove('mobile-menu-open');
+        if (mobileMenuToggle) mobileMenuToggle.setAttribute('aria-expanded', 'false');
+        setToggleIcon(false);
+    }
+
+    if (mobileMenuToggle && mobileMenu) {
+        mobileMenuToggle.addEventListener('click', function () {
+            if (mobileMenu.classList.contains('active')) {
+                closeMobileMenu();
+            } else {
+                openMobileMenu();
+            }
+        });
+
+        if (mobileMenuClose) {
+            mobileMenuClose.addEventListener('click', closeMobileMenu);
+        }
+
+        if (mobileMenuOverlay) {
+            mobileMenuOverlay.addEventListener('click', closeMobileMenu);
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') closeMobileMenu();
+        });
+
+        // Close menu when a plain nav link is clicked (not the services submenu toggle)
+        mobileMenu.querySelectorAll('.mobile-nav-list > .nav-item > .nav-link, .mobile-dropdown-menu a').forEach(function (link) {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        // Services submenu accordion toggle
+        mobileMenu.querySelectorAll('.mobile-dropdown-toggle').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                const parent = btn.closest('.mobile-dropdown-has-menu');
+                if (!parent) return;
+                const isOpen = parent.classList.toggle('active');
+                btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            });
+        });
+
+        // Reset state if resized up to desktop nav breakpoint
+        window.addEventListener('resize', function () {
+            if (window.innerWidth >= 1200) {
+                closeMobileMenu();
+            }
+        });
+    }
+
 
 
   

@@ -484,6 +484,19 @@
     .footer-links-wrapper .col-lg-7 {
     padding-left: 22px;
 }
+
+    #bookServicesSlider .slick-center .card-opened {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .opened-right {
+        width: 100%;
+    }
+
+    .book-card {
+        height: 420px;
+    }
 }
 
 /*for-landscape_mobile view-576*/
@@ -682,7 +695,9 @@ top: 660px;
         max-width: 240px;
     }
 
-
+    .navbar-brand-logo {
+        left: 20px;
+    }
 
 
 }

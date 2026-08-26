@@ -338,7 +338,7 @@ domReady(function () {
                     breakpoint: 575,
                     settings: {
                          slidesToShow: 1,
-                         centerPadding: '50px',
+                         centerPadding: '60px',
                     }
                 }
             ]
